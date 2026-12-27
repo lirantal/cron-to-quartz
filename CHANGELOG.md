@@ -1,3 +1,11 @@
+## [1.4.17](https://github.com/lirantal/cron-to-quartz/compare/v1.4.16...v1.4.17) (2026-12-27)
+
+
+### Bug Fixes
+
+* **parser:** preserve schedules with spaces and tabs ([f6142fd](https://github.com/lirantal/cron-to-quartz/commit/f6142fd91a1d6aafc98f16e9ca3d3f391a655bee))
+* **parser:** preserve schedules with spaces and tabs 🤖🤖🤖 ([#47](https://github.com/lirantal/cron-to-quartz/issues/47)) ([c27221a](https://github.com/lirantal/cron-to-quartz/commit/c27221a3cc90136b076cc3fece1a96f223fb12c6))
+
 ## [1.4.16](https://github.com/lirantal/cron-to-quartz/compare/v1.4.15...v1.4.16) (2026-11-03)
 
 
