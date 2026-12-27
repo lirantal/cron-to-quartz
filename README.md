@@ -58,6 +58,8 @@ var quartz = C2Q.getQuartz("0 0,12 1 */2 *");
 var quartz = C2Q.getQuartz("00 11,13 * * *");
 ```
 
+Fields may be separated by spaces or tabs, including when aligning columns in a crontab.
+
 ## Special cases
 
 The Quartz Scheduler isn't fully compatible with the CRON notation, so while CRON allows logical OR expressions, Quartz doesn't do that. For this reason, if you provide such CRON syntax, then the `C2Q` object will yield an array of 2 values:

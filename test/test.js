@@ -6,6 +6,15 @@ describe('CRON to Quartz - Test Suite', () => {
 
   describe('Sanity Tests for CRON to Quartz conversion', () => {
 
+    test.each([
+      ['  0  9 * * 1-5  ', '0 0 9 ? * 2-6 *'],
+      ['0\t9\t*\t*\t1-5', '0 0 9 ? * 2-6 *'],
+      [' 0  15 9\t* * 1-5 ', '0 15 9 ? * 2-6 *'],
+      ['\t@hourly ', '0 0 * * * ? *']
+    ])('handles whitespace in %j', (input, expected) => {
+      expect(C2Q.getQuartz(input)).toEqual([expected.split(' ')])
+    })
+
     test(
       'CRON @hourly should resolve to a proper quartz configuration',
       () => {
