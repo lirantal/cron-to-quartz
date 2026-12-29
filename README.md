@@ -47,7 +47,7 @@ yarn run test
 In your NodeJS projects, simply require this library:
 
 ```javascript
-var C2Q = require("../index.js");
+var C2Q = require("cron-to-quartz");
 ```
 
 Then you can just query the `C2Q` object with any cron notation as seen in the following examples:
