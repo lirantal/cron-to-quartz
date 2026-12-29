@@ -1,3 +1,5 @@
+## [1.4.18](https://github.com/lirantal/cron-to-quartz/compare/v1.4.17...v1.4.18) (2026-12-29)
+
 ## [1.4.17](https://github.com/lirantal/cron-to-quartz/compare/v1.4.16...v1.4.17) (2026-12-27)
 
 
