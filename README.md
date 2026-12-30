@@ -60,6 +60,8 @@ var quartz = C2Q.getQuartz("00 11,13 * * *");
 
 Fields may be separated by spaces or tabs, including when aligning columns in a crontab.
 
+Day-of-week ranges use Quartz's weekday numbers but keep the same step. For example, `1-5/2` (Monday, Wednesday and Friday) becomes `2-6/2`.
+
 ## Special cases
 
 The Quartz Scheduler isn't fully compatible with the CRON notation, so while CRON allows logical OR expressions, Quartz doesn't do that. For this reason, if you provide such CRON syntax, then the `C2Q` object will yield an array of 2 values:

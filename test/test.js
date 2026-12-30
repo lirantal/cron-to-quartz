@@ -15,6 +15,16 @@ describe('CRON to Quartz - Test Suite', () => {
       expect(C2Q.getQuartz(input)).toEqual([expected.split(' ')])
     })
 
+    test.each([
+      ['1-5/2', '2-6/2'],
+      ['*/2', '*/2'],
+      ['1-3/2,4-6/2', '2-4/2,5-7/2']
+    ])('preserves the step in day-of-week field %s', (weekday, expected) => {
+      expect(C2Q.getQuartz('0 12 * * ' + weekday)).toEqual([
+        ['0', '0', '12', '?', '*', expected, '*']
+      ])
+    })
+
     test(
       'CRON @hourly should resolve to a proper quartz configuration',
       () => {
