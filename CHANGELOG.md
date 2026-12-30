@@ -1,3 +1,10 @@
+## [1.4.19](https://github.com/lirantal/cron-to-quartz/compare/v1.4.18...v1.4.19) (2026-12-30)
+
+
+### Bug Fixes
+
+* preserve day-of-week steps when converting to Quartz ([#49](https://github.com/lirantal/cron-to-quartz/issues/49)) ([dd2bdfc](https://github.com/lirantal/cron-to-quartz/commit/dd2bdfc6cf0aa73a9627d9a307a9dbbecf280626))
+
 ## [1.4.18](https://github.com/lirantal/cron-to-quartz/compare/v1.4.17...v1.4.18) (2026-12-29)
 
 ## [1.4.17](https://github.com/lirantal/cron-to-quartz/compare/v1.4.16...v1.4.17) (2026-12-27)
