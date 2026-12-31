@@ -60,6 +60,8 @@ var quartz = C2Q.getQuartz("00 11,13 * * *");
 
 Fields may be separated by spaces or tabs, including when aligning columns in a crontab.
 
+Unix weekdays `0` and `7` both mean Sunday (Quartz `1`). The full week `0-7` becomes `1-7`.
+
 Day-of-week ranges use Quartz's weekday numbers but keep the same step. For example, `1-5/2` (Monday, Wednesday and Friday) becomes `2-6/2`.
 
 ## Special cases
