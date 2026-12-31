@@ -1,3 +1,10 @@
+## [1.4.20](https://github.com/lirantal/cron-to-quartz/compare/v1.4.19...v1.4.20) (2026-12-31)
+
+
+### Bug Fixes
+
+* map Unix Sunday 7 to Quartz Sunday 1 🤖🤖🤖 ([#51](https://github.com/lirantal/cron-to-quartz/issues/51)) ([dfd8438](https://github.com/lirantal/cron-to-quartz/commit/dfd8438f1b4f1c8bae7099a3bd7ee9cf7e4089af))
+
 ## [1.4.19](https://github.com/lirantal/cron-to-quartz/compare/v1.4.18...v1.4.19) (2026-12-30)
 
 
