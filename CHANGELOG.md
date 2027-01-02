@@ -1,3 +1,10 @@
+## [1.4.21](https://github.com/lirantal/cron-to-quartz/compare/v1.4.20...v1.4.21) (2027-01-02)
+
+
+### Performance Improvements
+
+* **parser:** skip discarded weekday conversions and scan digits in place ([#52](https://github.com/lirantal/cron-to-quartz/issues/52)) ([2dc1536](https://github.com/lirantal/cron-to-quartz/commit/2dc1536fcc0e6fd8a0a1bb4034e3269cbe42b2e8))
+
 ## [1.4.20](https://github.com/lirantal/cron-to-quartz/compare/v1.4.19...v1.4.20) (2026-12-31)
 
 
